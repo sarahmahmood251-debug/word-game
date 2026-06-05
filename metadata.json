@@ -1,0 +1,6 @@
+{
+  "name": "การ์ดคำศัพท์พลิกได้",
+  "description": "แอปพลิเคชันการ์ดคำศัพท์ภาษาอังกฤษแบบ 3D พลิกได้ พร้อมระบบเพิ่มและจัดการคลังคำศัพท์ บันทึกข้อมูลผ่าน LocalStorage",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
